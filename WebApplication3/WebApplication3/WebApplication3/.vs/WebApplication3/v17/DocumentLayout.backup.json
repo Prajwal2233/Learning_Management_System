@@ -1,0 +1,447 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|e:\\final-waap\\webapplication3\\webapplication3\\webapplication3\\webapplication3\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\contactus.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\contactus.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\educatordashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\educatordashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\courses.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\courses.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\educatordashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\educatordashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\courses.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\courses.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\coursedetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\coursedetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\scripts\\app-utils.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\scripts\\app-utils.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\styles\\main.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\styles\\main.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\educatordashboard.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\educatordashboard.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\studentdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\studentdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\admindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\admindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\studentdashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\studentdashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\coursedetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\coursedetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\web.debug.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\web.debug.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\contactus.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\contactus.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\webapplication3\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9310B3B4-3CF8-4706-935F-FC6E4E381AA0}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication3\\Dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Login.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\Login.aspx",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Login.aspx",
+              "RelativeToolTip": "WebApplication3\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-19T19:34:57.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ContactUs.aspx",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\ContactUs.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\ContactUs.aspx",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\ContactUs.aspx",
+              "RelativeToolTip": "WebApplication3\\ContactUs.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-20T14:47:51.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Global.asax.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Global.asax.cs",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Global.asax.cs",
+              "RelativeToolTip": "WebApplication3\\Global.asax.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA3wBcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T22:13:40.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.aspx",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\index.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\index.aspx",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\index.aspx",
+              "RelativeToolTip": "WebApplication3\\index.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-19T06:39:06.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "index.aspx.cs",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\index.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\index.aspx.cs",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\index.aspx.cs",
+              "RelativeToolTip": "WebApplication3\\index.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T19:13:43.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Register.aspx",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Register.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\Register.aspx",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Register.aspx",
+              "RelativeToolTip": "WebApplication3\\Register.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-19T22:15:30.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EducatorDashboard.aspx.cs",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\EducatorDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\EducatorDashboard.aspx.cs",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\EducatorDashboard.aspx.cs",
+              "RelativeToolTip": "WebApplication3\\EducatorDashboard.aspx.cs",
+              "ViewState": "AgIAAHcCAAAAAAAAAAAYwOgCAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T00:59:29.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Web.config",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Web.config",
+              "RelativeDocumentMoniker": "WebApplication3\\Web.config",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Web.config",
+              "RelativeToolTip": "WebApplication3\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-20T17:18:19.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Register.aspx.cs",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Register.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Register.aspx.cs",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Register.aspx.cs",
+              "RelativeToolTip": "WebApplication3\\Register.aspx.cs",
+              "ViewState": "AgIAACABAAAAAAAAAAAAwEIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T22:16:27.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "courses.aspx.cs",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\courses.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\courses.aspx.cs",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\courses.aspx.cs",
+              "RelativeToolTip": "WebApplication3\\courses.aspx.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAkwLYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T22:01:26.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Login.aspx.cs",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Login.aspx.cs",
+              "RelativeToolTip": "WebApplication3\\Login.aspx.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowDQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T19:36:05.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EducatorDashboard.aspx",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\EducatorDashboard.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\EducatorDashboard.aspx",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\EducatorDashboard.aspx",
+              "RelativeToolTip": "WebApplication3\\EducatorDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-21T00:55:30.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "courses.aspx",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\courses.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\courses.aspx",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\courses.aspx",
+              "RelativeToolTip": "WebApplication3\\courses.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-19T19:21:17.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CourseDetails.aspx.cs",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\CourseDetails.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\CourseDetails.aspx.cs",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\CourseDetails.aspx.cs",
+              "RelativeToolTip": "WebApplication3\\CourseDetails.aspx.cs",
+              "ViewState": "AgIAABgBAAAAAAAAAAAmwB0BAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T02:33:45.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Main.css",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Styles\\Main.css",
+              "RelativeDocumentMoniker": "WebApplication3\\Styles\\Main.css",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Styles\\Main.css",
+              "RelativeToolTip": "WebApplication3\\Styles\\Main.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-19T19:18:06.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "app-utils.js",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Scripts\\app-utils.js",
+              "RelativeDocumentMoniker": "WebApplication3\\Scripts\\app-utils.js",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Scripts\\app-utils.js",
+              "RelativeToolTip": "WebApplication3\\Scripts\\app-utils.js",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAGUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-19T19:40:53.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EducatorDashboard.aspx.designer.cs",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\EducatorDashboard.aspx.designer.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\EducatorDashboard.aspx.designer.cs",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\EducatorDashboard.aspx.designer.cs",
+              "RelativeToolTip": "WebApplication3\\EducatorDashboard.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T07:18:33.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StudentDashboard.aspx.cs",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\StudentDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\StudentDashboard.aspx.cs",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\StudentDashboard.aspx.cs",
+              "RelativeToolTip": "WebApplication3\\StudentDashboard.aspx.cs",
+              "ViewState": "AgIAAJsBAAAAAAAAAAAowLMBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T22:39:00.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminDashboard.aspx",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\AdminDashboard.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\AdminDashboard.aspx",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\AdminDashboard.aspx",
+              "RelativeToolTip": "WebApplication3\\AdminDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-19T19:30:59.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AdminDashboard.aspx.cs",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\AdminDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\AdminDashboard.aspx.cs",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\AdminDashboard.aspx.cs",
+              "RelativeToolTip": "WebApplication3\\AdminDashboard.aspx.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAiwCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T19:31:56.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StudentDashboard.aspx",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\StudentDashboard.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\StudentDashboard.aspx",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\StudentDashboard.aspx",
+              "RelativeToolTip": "WebApplication3\\StudentDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-19T19:32:47.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CourseDetails.aspx",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\CourseDetails.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\CourseDetails.aspx",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\CourseDetails.aspx",
+              "RelativeToolTip": "WebApplication3\\CourseDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-21T02:30:35.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\Dashboard.aspx",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Dashboard.aspx",
+              "RelativeToolTip": "WebApplication3\\Dashboard.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-20T20:20:12.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Web.Debug.config",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Web.Debug.config",
+              "RelativeDocumentMoniker": "WebApplication3\\Web.Debug.config",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\Web.Debug.config",
+              "RelativeToolTip": "WebApplication3\\Web.Debug.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-20T17:36:23.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ContactUs.aspx.cs",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\ContactUs.aspx.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\ContactUs.aspx.cs",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\ContactUs.aspx.cs",
+              "RelativeToolTip": "WebApplication3\\ContactUs.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:48:28.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "about.aspx",
+              "DocumentMoniker": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\about.aspx",
+              "RelativeDocumentMoniker": "WebApplication3\\about.aspx",
+              "ToolTip": "E:\\final-waap\\WebApplication3\\WebApplication3\\WebApplication3\\WebApplication3\\about.aspx",
+              "RelativeToolTip": "WebApplication3\\about.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-19T19:29:32.84Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
